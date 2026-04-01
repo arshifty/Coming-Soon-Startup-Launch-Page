@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coming Soon: Startup Launch Page</title>
+    <meta name="description"
+        content="Join the waitlist for Your Company — the all-in-one platform for creators, freelancers &amp; businesses to build, launch &amp; grow digital experiences faster. Early access opening June 2026. Get notified first!">
+    <meta name="keywords"
+        content="coming soon, early access, waitlist, launch page, digital tools, creators platform, freelancer tools, business automation, fast launch, Bangladesh">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Background SVG -->
+    <svg id="svg-bg" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+        <defs>
+            <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#4f46e5" stop-opacity="0.08" />
+                <stop offset="100%" stop-color="#c084fc" stop-opacity="0.08" />
+            </linearGradient>
+
+            <style>
+                @keyframes float1 {
+
+                    0%,
+                    100% {
+                        transform: translate(0, 0) rotate(0deg);
+                    }
+
+                    50% {
+                        transform: translate(80px, -60px) rotate(15deg);
+                    }
+                }
+
+                @keyframes float2 {
+
+                    0%,
+                    100% {
+                        transform: translate(0, 0) rotate(0deg);
+                    }
+
+                    50% {
+                        transform: translate(-70px, 90px) rotate(-20deg);
+                    }
+                }
+
+                @keyframes float3 {
+
+                    0%,
+                    100% {
+                        transform: translate(0, 0) scale(1);
+                    }
+
+                    50% {
+                        transform: translate(40px, -40px) scale(1.15);
+                    }
+                }
+
+                .shape1 {
+                    animation: float1 25s infinite ease-in-out;
+                }
+
+                .shape2 {
+                    animation: float2 32s infinite ease-in-out;
+                }
+
+                .shape3 {
+                    animation: float3 18s infinite ease-in-out;
+                }
+            </style>
+        </defs>
+
+        <!-- Soft background gradient -->
+        <rect width="1920" height="1080" fill="url(#grad1)" />
+
+        <!-- Floating animated shapes -->
+        <circle cx="320" cy="280" r="180" fill="#c084fc" fill-opacity="0.07" class="shape1" />
+        <polygon points="1450,650 1580,850 1320,850" fill="#a78bfa" fill-opacity="0.06" class="shape2" />
+        <circle cx="980" cy="720" r="95" fill="#e0bbff" fill-opacity="0.09" class="shape3" />
+        <ellipse cx="520" cy="820" rx="140" ry="80" fill="#7c3aed" fill-opacity="0.05" class="shape1" />
+        <circle cx="1420" cy="320" r="110" fill="#c026d3" fill-opacity="0.06" class="shape2" />
+        <rect x="1100" y="180" width="90" height="90" rx="15" fill="#a78bfa" fill-opacity="0.04"
+            transform="rotate(25 1145 225)" class="shape3" />
+
+        <!-- Tiny floating dots -->
+        <circle cx="280" cy="180" r="6" fill="#ddd6fe" opacity="0.8">
+            <animate attributeName="cy" values="180;140;180" dur="8s" repeatCount="indefinite" />
+        </circle>
+        <circle cx="1650" cy="520" r="5" fill="#ddd6fe" opacity="0.7">
+            <animate attributeName="cx" values="1650;1690;1650" dur="11s" repeatCount="indefinite" />
+        </circle>
+        <circle cx="720" cy="450" r="4" fill="#c4b5fd" opacity="0.9">
+            <animate attributeName="cy" values="450;410;450" dur="7s" repeatCount="indefinite" />
+        </circle>
+    </svg>
+
+    <!-- Glow Effect -->
+    <div class="glow"></div>
+
+    <!-- Main Content -->
+    <div class="content">
+
+        <!-- Badge -->
+        <div class="badge">🚀 Early Access • Launching June 2026</div>
+
+        <!-- Headline -->
+        <h1 class="title">Build. Launch. Grow.</h1>
+
+        <!-- Subheadline -->
+        <p class="tagline">
+            We help creators, freelancers, and businesses launch powerful digital experiences
+            faster than ever with <span id="company-name">Your Company</span>.
+        </p>
+
+        <!-- Feature Highlights -->
+        <div class="features">
+            <p>⚡ Super Fast Performance</p>
+            <p>🤖 Smart Automation</p>
+            <p>📊 Data-Driven Growth</p>
+        </div>
+
+        <!-- Countdown -->
+        <div class="countdown">
+            <div class="time-box"><span id="days">00</span>
+                <p>Days</p>
+            </div>
+            <div class="time-box"><span id="hours">00</span>
+                <p>Hours</p>
+            </div>
+            <div class="time-box"><span id="minutes">00</span>
+                <p>Minutes</p>
+            </div>
+            <div class="time-box"><span id="seconds">00</span>
+                <p>Seconds</p>
+            </div>
+        </div>
+
+        <!-- Waitlist Form -->
+        <form id="waitlist-form" action="" method="POST" class="form">
+            <input type="email" name="email" placeholder="Enter your email for early access" required>
+            <button type="submit" id="submit-btn">Get Early Access</button>
+        </form>
+
+        <!-- Social Proof -->
+        <p class="message">
+            <span class="pulse-dot"></span>
+            <span id="user-count">128</span>+ founders & creators joined the waitlist
+        </p>
+        <p class="live-activity" id="live-activity"></p>
+    </div>
+
+    <!-- About Section -->
+    <section class="about">
+        <h2>Why Choose Us?</h2>
+        <div class="about-grid">
+            <div class="card">
+                <h3>⚡ Speed First</h3>
+                <p>Optimized performance to help your business grow without limits.</p>
+            </div>
+            <div class="card">
+                <h3>🎯 Smart Tools</h3>
+                <p>Automation and tools designed to save time and boost productivity.</p>
+            </div>
+            <div class="card">
+                <h3>🚀 Built for Growth</h3>
+                <p>Everything you need to scale your brand and reach more customers.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <div class="footer">
+        © 2026 • Made with ❤️ for something awesome
+    </div>
+
+    <!-- Scripts -->
+    <script>
+        const launchDate = new Date("June 30, 2026 00:00:00").getTime();
+
+        const countdownFunction = setInterval(function () {
+            const now = new Date().getTime();
+            const distance = launchDate - now;
+            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+            document.getElementById("days").innerHTML = days.toString().padStart(2, '0');
+            document.getElementById("hours").innerHTML = hours.toString().padStart(2, '0');
+            document.getElementById("minutes").innerHTML = minutes.toString().padStart(2, '0');
+            document.getElementById("seconds").innerHTML = seconds.toString().padStart(2, '0');
+
+            if (distance < 0) {
+                clearInterval(countdownFunction);
+                document.querySelector(".countdown").innerHTML = "WE ARE LIVE!";
+            }
+        }, 1000);
+    </script>
+
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+        import { getFirestore, collection, addDoc, onSnapshot, query, where, getDocs }
+            from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+
+        const firebaseConfig = {
+            apiKey: "AIzaSyBLH5q8RY-2zeYyh5Jwm8xqWaO0aZ2bQSw",
+            authDomain: "startup-launch-page.firebaseapp.com",
+            projectId: "startup-launch-page",
+        };
+
+        const app = initializeApp(firebaseConfig);
+        const db = getFirestore(app);
+        const usersRef = collection(db, "waitlist");
+        const counterElement = document.getElementById("user-count");
+
+        onSnapshot(usersRef, (snapshot) => { counterElement.innerText = snapshot.size; });
+
+        const form = document.getElementById("waitlist-form");
+        form.addEventListener("submit", async (e) => {
+            e.preventDefault();
+            const email = form.email.value;
+            const button = document.getElementById("submit-btn");
+            const status = document.querySelector(".message");
+            button.innerHTML = "Joining...";
+            button.disabled = true;
+
+            try {
+                const q = query(usersRef, where("email", "==", email));
+                const querySnapshot = await getDocs(q);
+                if (!querySnapshot.empty) {
+                    status.innerHTML = "⚠️ Email already registered!";
+                    button.disabled = false;
+                    button.innerHTML = "Get Early Access";
+                    return;
+                }
+                await addDoc(usersRef, { email: email, createdAt: new Date() });
+                status.innerHTML = "✨ You're in! Welcome aboard.";
+                alert("🎉 Success! You're now on the waitlist."); // <-- added alert
+                form.reset();
+                button.innerHTML = "Joined!";
+            } catch (error) {
+                status.innerHTML = "❌ Error. Try again.";
+                button.disabled = false;
+                button.innerHTML = "Get Early Access";
+            }
+        });
+    </script>
+
+    <script>
+        const messages = [
+            "Someone just joined 🚀",
+            "New signup from Dhaka 🇧🇩",
+            "Another creator joined ✨",
+            "Freelancer just signed up 💼"
+        ];
+
+        const activityEl = document.getElementById("live-activity");
+
+        function showActivity() {
+            const randomMsg = messages[Math.floor(Math.random() * messages.length)];
+            activityEl.innerText = randomMsg;
+            activityEl.style.opacity = 1;
+            setTimeout(() => { activityEl.style.opacity = 0; }, 3000);
+            setTimeout(showActivity, Math.random() * 7000 + 4000);
+        }
+
+        showActivity();
+    </script>
+
+</body>
+
+</html>
